@@ -1,0 +1,8 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg/master/scripts/vcpkg.schema.json",
+  "dependencies": [
+    "fmt",
+    "spdlog"
+  ],
+  "builtin-baseline": "3426db05b996481ca31e56fff5e0c0595f66d60e"
+}
