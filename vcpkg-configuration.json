@@ -1,0 +1,8 @@
+{
+  "default-registry": {
+    "kind": "git",
+    "repository": "https://github.com/Microsoft/vcpkg",
+    "baseline": "3426db05b996481ca31e56fff5e0c0595f66d60e"
+  },
+  "registries": []
+}
